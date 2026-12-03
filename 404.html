@@ -6,9 +6,9 @@
   <script>
     // GitHub Pages serves this for any missing path, so /myportfolio/contact
     // goes back to the home page and scrolls to #contact (portfolio.js then hides the #).
-    var parts = location.pathname.replace(/\/+$/, '').split('/');
-    var section = parts.pop();
-    location.replace(parts.join('/') + '/#' + section);
+    // Fixed base and a plain section name only, so a path like //other-site.com/x can't redirect away.
+    var section = location.pathname.replace(/\/+$/, '').split('/').pop();
+    location.replace('/myportfolio/' + (/^[A-Za-z0-9_-]+$/.test(section) ? '#' + section : ''));
   </script>
 </head>
 <body style="background:#050505"></body>
