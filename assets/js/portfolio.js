@@ -59,6 +59,15 @@
       link.addEventListener('click', () => mobileMenu.classList.remove('open'));
     });
 
+    // In-page links scroll without adding #section to the address bar
+    document.addEventListener('click', e => {
+      const link = e.target.closest('a[href^="#"]');
+      const target = link && link.getAttribute('href').length > 1 && document.querySelector(link.getAttribute('href'));
+      if (!target) return;
+      e.preventDefault();
+      target.scrollIntoView();
+    });
+
     // Toast
     function showToast(msg, isError = false) {
       const toast = document.getElementById('toast');
