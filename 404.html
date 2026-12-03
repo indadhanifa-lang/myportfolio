@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hanifa Portfolio</title>
+  <script>
+    // GitHub Pages serves this for any missing path, so /myportfolio/contact
+    // goes back to the home page and scrolls to #contact (portfolio.js then hides the #).
+    var parts = location.pathname.replace(/\/+$/, '').split('/');
+    var section = parts.pop();
+    location.replace(parts.join('/') + '/#' + section);
+  </script>
+</head>
+<body style="background:#050505"></body>
+</html>
