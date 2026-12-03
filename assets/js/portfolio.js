@@ -60,12 +60,20 @@
     });
 
     // In-page links scroll without adding #section to the address bar
+    const clearHash = () => { if (location.hash) history.replaceState(null, '', location.pathname + location.search); };
+    // An opened link like /#contact: scroll there ourselves, then tidy the address bar
+    window.addEventListener('load', () => {
+      const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+      if (target) target.scrollIntoView();
+      clearHash();
+    });
     document.addEventListener('click', e => {
       const link = e.target.closest('a[href^="#"]');
       const target = link && link.getAttribute('href').length > 1 && document.querySelector(link.getAttribute('href'));
       if (!target) return;
       e.preventDefault();
       target.scrollIntoView();
+      clearHash();
     });
 
     // Toast
