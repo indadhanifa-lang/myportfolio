@@ -1,0 +1,1866 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hanifa — Web Designer</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/portfolio.css?v=27" />
+    <link rel="stylesheet" href="assets/css/tailwind.css?v=1" />
+  </head>
+  <body class="bg-grid">
+    <div id="spotlight"></div>
+
+    <!-- Background Blobs -->
+    <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden">
+      <div
+        class="absolute top-1/4 -left-32 w-96 h-96 rounded-full text-indigo-600/20 animate-pulse-glow"
+      ></div>
+      <div
+        class="absolute top-2/3 right-0 w-80 h-80 rounded-full text-purple-600/15 animate-pulse-glow"
+        style="animation-delay: 3s"
+      ></div>
+      <div
+        class="absolute bottom-0 left-1/3 w-72 h-72 rounded-full text-cyan-500/10 animate-pulse-glow"
+        style="animation-delay: 5s"
+      ></div>
+    </div>
+
+    <!-- Stars -->
+    <div class="fixed inset-0 z-0 pointer-events-none">
+      <div
+        class="absolute top-[15%] left-[20%] w-1 h-1 bg-white rounded-full animate-twinkle"
+      ></div>
+      <div
+        class="absolute top-[40%] right-[30%] w-0.5 h-0.5 bg-indigo-400 rounded-full animate-twinkle"
+        style="animation-delay: 1s"
+      ></div>
+      <div
+        class="absolute top-[70%] left-[60%] w-1 h-1 bg-purple-400 rounded-full animate-twinkle"
+        style="animation-delay: 2s"
+      ></div>
+      <div
+        class="absolute top-[25%] right-[15%] w-0.5 h-0.5 bg-cyan-400 rounded-full animate-twinkle"
+        style="animation-delay: 3s"
+      ></div>
+      <div
+        class="absolute top-[85%] left-[10%] w-1 h-1 bg-white rounded-full animate-twinkle"
+        style="animation-delay: 0.5s"
+      ></div>
+      <div
+        class="absolute top-[55%] left-[80%] w-0.5 h-0.5 bg-indigo-300 rounded-full animate-twinkle"
+        style="animation-delay: 1.5s"
+      ></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav
+      id="navbar"
+      class="fixed top-6 left-1/2 -translate-x-1/2 z-50 glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-10"
+      style="box-shadow: 0 0 20px rgba(0, 0, 0, 0.3)"
+    >
+      <a href="#home" class="flex items-center">
+        <img
+          src="assets/images/logo-mark.png"
+          alt="Hanifa Indad — home"
+          class="w-14 h-14 rounded-full"
+        />
+      </a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#home" class="nav-link text-sm font-medium active">Home</a>
+        <a href="#about" class="nav-link text-sm font-medium">About</a>
+        <a href="#projects" class="nav-link text-sm font-medium">Projects</a>
+        <a href="#certificates" class="nav-link text-sm font-medium">Certificates</a>
+        <a href="#contact" class="nav-link text-sm font-medium">Contact</a>
+      </div>
+      <a
+        href="#contact"
+        class="hidden md:inline-flex items-center gap-2 bg-white text-black text-sm font-medium px-6 py-3 rounded-full hover:scale-[1.02] transition-transform duration-300"
+      >
+        Let's Talk
+        <iconify-icon icon="lucide:arrow-right" width="16"></iconify-icon>
+      </a>
+      <button id="menuBtn" class="md:hidden text-white" aria-label="Menu">
+        <iconify-icon icon="lucide:menu" width="20"></iconify-icon>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu">
+      <button
+        id="closeMenuBtn"
+        class="absolute top-8 right-8 text-white"
+        aria-label="Close menu"
+      >
+        <iconify-icon icon="lucide:x" width="24"></iconify-icon>
+      </button>
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#certificates" class="mobile-nav-link">Certificates</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+
+    <!-- ========== HERO / HOME ========== -->
+    <section
+      id="home"
+      class="relative z-10 min-h-screen flex flex-col items-center justify-center px-6 pt-36 pb-20 text-center"
+    >
+      <div class="absolute top-0 left-0 right-0 h-px overflow-hidden">
+        <div
+          class="absolute top-0 h-full w-1/3 bg-gradient-to-r from-transparent via-indigo-500 to-transparent"
+          style="animation: scan-beam 8s cubic-bezier(0.4, 0, 0.2, 1) infinite"
+        ></div>
+      </div>
+
+      <div
+        class="w-full max-w-6xl mx-auto grid md:grid-cols-[5fr_7fr] gap-14 lg:gap-20 items-center"
+      >
+        <!-- Portrait in an arch, with an offset outline in the logo's blush pink -->
+        <div
+          class="reveal-card relative w-full max-w-[19rem] md:max-w-sm mx-auto"
+          style="transition-delay: 0.1s"
+        >
+          <div class="hero-arch-outline"></div>
+          <div
+            class="hero-arch relative overflow-hidden border border-white/10"
+            style="aspect-ratio: 4/5"
+          >
+            <img
+              src="assets/images/hanifa-portrait.png"
+              alt="Hanifa Indad"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+
+        <!-- Intro -->
+        <div class="md:text-left">
+          <h1 class="reveal hero-name" style="transition-delay: 0.2s">
+            <span class="sr-only">Hi, I'm Hanifa</span
+            ><span id="heroType" aria-hidden="true"></span
+            ><span class="type-caret" aria-hidden="true"></span>
+          </h1>
+
+          <p
+            class="reveal text-neutral-400 text-base md:text-lg font-light leading-relaxed max-w-md mx-auto md:mx-0 mt-7"
+            style="transition-delay: 0.35s"
+          >
+            I build simple websites and fun games.
+          </p>
+
+          <div
+            class="reveal flex flex-wrap items-center justify-center md:justify-start gap-3 mt-9"
+            style="transition-delay: 0.45s"
+          >
+            <a
+              href="#projects"
+              class="inline-flex items-center gap-2 bg-white text-black text-sm font-medium px-7 py-3.5 rounded-full hover:scale-[1.02] transition-transform duration-300"
+            >
+              View my work
+            </a>
+            <a
+              href="#contact"
+              class="inline-flex items-center gap-2 glass-panel text-white text-sm font-medium px-7 py-3.5 rounded-full hover:scale-[1.02] transition-all duration-300"
+            >
+              <iconify-icon icon="lucide:mail" width="16"></iconify-icon>
+              Get in touch
+            </a>
+          </div>
+
+          <!-- Stats -->
+          <div
+            class="reveal hero-stats grid grid-cols-3 gap-3 mt-12 max-w-md mx-auto md:mx-0"
+            style="transition-delay: 0.55s"
+          >
+            <div class="glass-panel rounded-2xl p-5 text-center">
+              <div class="text-2xl md:text-3xl font-semibold gradient-text">
+                5
+              </div>
+              <div class="text-xs text-neutral-500 mt-1">Projects</div>
+            </div>
+            <div class="glass-panel rounded-2xl p-5 text-center">
+              <div class="text-2xl md:text-3xl font-semibold gradient-text">
+                4th
+              </div>
+              <div class="text-xs text-neutral-500 mt-1">Year</div>
+            </div>
+            <div class="glass-panel rounded-2xl p-5 text-center">
+              <div class="text-2xl md:text-3xl font-semibold gradient-text">
+                6+
+              </div>
+              <div class="text-xs text-neutral-500 mt-1">Tools</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating logos of the stack I use, along the sides of the hero -->
+      <div
+        class="stack-logo left-[2%] top-[22%]"
+        style="animation-delay: 0s"
+        title="HTML"
+        aria-label="HTML"
+        role="img"
+      >
+        <iconify-icon icon="devicon:html5" width="28"></iconify-icon>
+      </div>
+      <div
+        class="stack-logo left-[4%] top-[46%]"
+        style="animation-delay: 1.2s"
+        title="CSS"
+        aria-label="CSS"
+        role="img"
+      >
+        <iconify-icon icon="devicon:css3" width="28"></iconify-icon>
+      </div>
+      <div
+        class="stack-logo left-[2%] top-[70%]"
+        style="animation-delay: 2.4s"
+        title="JavaScript"
+        aria-label="JavaScript"
+        role="img"
+      >
+        <iconify-icon icon="devicon:javascript" width="28"></iconify-icon>
+      </div>
+      <div
+        class="stack-logo right-[2%] top-[70%]"
+        style="animation-delay: 2s"
+        title="MySQL"
+        aria-label="MySQL"
+        role="img"
+      >
+        <iconify-icon icon="devicon:mysql" width="28"></iconify-icon>
+      </div>
+      <div
+        class="stack-logo right-[2%] top-[22%]"
+        style="animation-delay: 0.6s"
+        title="PHP"
+        aria-label="PHP"
+        role="img"
+      >
+        <iconify-icon icon="devicon:php" width="28"></iconify-icon>
+      </div>
+      <div
+        class="stack-logo right-[4%] top-[46%]"
+        style="animation-delay: 1.8s"
+        title="Laravel"
+        aria-label="Laravel"
+        role="img"
+      >
+        <iconify-icon icon="devicon:laravel" width="28"></iconify-icon>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section
+      id="about"
+      class="relative z-10 min-h-screen flex items-center py-24 md:py-32 px-6"
+    >
+      <div class="w-full max-w-3xl mx-auto text-center">
+        <div>
+          <div>
+            <h2 class="reveal about-title mb-10">About me</h2>
+          </div>
+
+          <div>
+            <p
+              class="reveal text-lg md:text-xl text-neutral-300 font-medium leading-relaxed"
+              style="transition-delay: 0.1s"
+            >
+              I'm a 4th-year college student with a deep passion for web design.
+              I love turning ideas into clean, visually appealing layouts that
+              feel modern and intuitive.
+            </p>
+            <div class="space-y-5 mt-8">
+              <p
+                class="reveal text-lg md:text-xl text-neutral-300 font-medium leading-relaxed"
+                style="transition-delay: 0.2s"
+              >
+                Through my coursework and personal projects, I've developed a
+                strong eye for typography, color theory, and responsive design.
+                I'm always eager to learn new tools and techniques to level up
+                my craft.
+              </p>
+              <p
+                class="reveal text-lg md:text-xl text-neutral-300 font-medium leading-relaxed"
+                style="transition-delay: 0.25s"
+              >
+                When I'm not designing, you'll find me exploring design
+                inspiration on Dribbble, watching tutorial videos, or sketching
+                layout ideas in my notebook.
+              </p>
+            </div>
+
+            <dl
+              class="reveal grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-2xl mx-auto mt-12 pt-8 border-t border-white/10"
+              style="transition-delay: 0.3s"
+            >
+              <div>
+                <dt class="text-xs text-neutral-500">Based in</dt>
+                <dd class="text-sm text-neutral-200 mt-1">Cagayan de Oro</dd>
+              </div>
+              <div>
+                <dt class="text-xs text-neutral-500">Studying</dt>
+                <dd class="text-sm text-neutral-200 mt-1">BSIT, 4th year</dd>
+              </div>
+              <div>
+                <dt class="text-xs text-neutral-500">Focus</dt>
+                <dd class="text-sm text-neutral-200 mt-1">Web design and UI</dd>
+              </div>
+            </dl>
+
+            <div class="reveal mt-16" style="transition-delay: 0.35s">
+              <h3 class="text-lg font-medium text-neutral-100">
+                Technical Skills
+              </h3>
+              <div class="marquee mt-6 lg:-mx-24">
+                <div class="marquee-track">
+                  <ul class="flex gap-3 pr-3">
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="devicon:python"
+                        width="20"
+                      ></iconify-icon
+                      >Python
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="devicon:html5"
+                        width="20"
+                      ></iconify-icon
+                      >HTML
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="devicon:css3"
+                        width="20"
+                      ></iconify-icon
+                      >CSS
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="devicon:javascript"
+                        width="20"
+                      ></iconify-icon
+                      >JavaScript
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="devicon:laravel"
+                        width="20"
+                      ></iconify-icon
+                      >Laravel
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon icon="devicon:php" width="20"></iconify-icon
+                      >PHP
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="devicon:photoshop"
+                        width="20"
+                      ></iconify-icon
+                      >Photoshop
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="lucide:file-text"
+                        width="20"
+                        class="text-sky-400"
+                      ></iconify-icon
+                      >WPS Office
+                    </li>
+                  </ul>
+                  <ul class="flex gap-3 pr-3" aria-hidden="true">
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="devicon:python"
+                        width="20"
+                      ></iconify-icon
+                      >Python
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="devicon:html5"
+                        width="20"
+                      ></iconify-icon
+                      >HTML
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="devicon:css3"
+                        width="20"
+                      ></iconify-icon
+                      >CSS
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="devicon:javascript"
+                        width="20"
+                      ></iconify-icon
+                      >JavaScript
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="devicon:laravel"
+                        width="20"
+                      ></iconify-icon
+                      >Laravel
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon icon="devicon:php" width="20"></iconify-icon
+                      >PHP
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="devicon:photoshop"
+                        width="20"
+                      ></iconify-icon
+                      >Photoshop
+                    </li>
+                    <li
+                      class="glass-panel rounded-full pl-3 pr-4 py-2 flex items-center gap-2 text-sm text-neutral-200 whitespace-nowrap"
+                    >
+                      <iconify-icon
+                        icon="lucide:file-text"
+                        width="20"
+                        class="text-sky-400"
+                      ></iconify-icon
+                      >WPS Office
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="relative z-10 py-24 md:py-32 px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+          <span
+            class="reveal text-[11px] uppercase tracking-widest text-purple-400 font-medium"
+            >Projects</span
+          >
+          <h2
+            class="reveal text-3xl md:text-4xl font-semibold tracking-tight mt-4 gradient-text-subtle"
+            style="transition-delay: 0.1s"
+          >
+            My course projects
+          </h2>
+          <p
+            class="reveal text-neutral-500 text-sm mt-4 max-w-lg mx-auto"
+            style="transition-delay: 0.2s"
+          >
+            These are the projects I've created during my second year — each one
+            taught me something new about design and development.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Project 1: Kindergarten E-Learning (Capstone) -->
+          <div
+            class="reveal-card project-card glass-panel rounded-2xl overflow-hidden"
+            style="transition-delay: 0.1s; cursor: pointer"
+            onclick="openLightbox(0)"
+          >
+            <div
+              class="project-img-wrap card-slides"
+              style="aspect-ratio: 16/10"
+            >
+              <img
+                src="assets/images/kindergarten-hifi/1.png"
+                alt="Kindergarten e-learning login page"
+                class="project-img w-full h-full object-cover"
+                style="object-position: center top"
+              />
+              <img
+                src="assets/images/kindergarten-hifi/2.png"
+                alt="Kindergarten e-learning teacher dashboard"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+                style="object-position: center top"
+              />
+              <img
+                src="assets/images/kindergarten-hifi/4.png"
+                alt="Kindergarten e-learning choose your profile"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+                style="object-position: center top"
+              />
+              <img
+                src="assets/images/kindergarten-hifi/6.png"
+                alt="Kindergarten e-learning writing activity"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+                style="object-position: center top"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-3">
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-indigo"
+                  >E-Learning</span
+                >
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-cyan"
+                  >Capstone</span
+                >
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-purple"
+                  >4th Year</span
+                >
+              </div>
+              <h3 class="text-base font-medium mb-2">
+                Kindergarten E-Learning System
+              </h3>
+              <p
+                class="text-xs text-neutral-500 font-light leading-relaxed mb-4 line-clamp-2"
+              >
+                A capstone e-learning system where kindergarten learners play
+                learning games and their scores fill the DepEd ECCD
+                Developmental Checklist automatically.
+              </p>
+              <div class="flex items-center justify-between">
+                <div class="flex flex-wrap gap-2">
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >React</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >Next.js</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >PostgreSQL</span
+                  >
+                </div>
+                <span class="text-[10px] text-neutral-600 shrink-0"
+                  >Quick view</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: CDO Travel and Tours -->
+          <div
+            class="reveal-card project-card glass-panel rounded-2xl overflow-hidden"
+            style="transition-delay: 0.2s; cursor: pointer"
+            onclick="openLightbox(1)"
+          >
+            <div
+              class="project-img-wrap card-slides"
+              style="aspect-ratio: 16/10"
+            >
+              <img
+                src="assets/images/CDO-Travel-and-Tours-Hifi/homepage-viewport.png"
+                alt="CDO Travel and Tours homepage"
+                class="project-img w-full h-full object-cover"
+                style="object-position: center top"
+              />
+              <img
+                src="assets/images/CDO-Travel-and-Tours-Hifi/admin-dashboard.png"
+                alt="CDO Travel and Tours admin dashboard"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+                style="object-position: center top"
+              />
+              <img
+                src="assets/images/CDO-Travel-and-Tours-Hifi/staff-dashboard.png"
+                alt="CDO Travel and Tours staff dashboard"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+                style="object-position: center top"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-3">
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-cyan"
+                  >Travel Site</span
+                >
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-purple"
+                  >3rd Year</span
+                >
+              </div>
+              <h3 class="text-base font-medium mb-2">CDO Travel and Tours</h3>
+              <p
+                class="text-xs text-neutral-500 font-light leading-relaxed mb-4 line-clamp-2"
+              >
+                A tour booking system for trips around Cagayan de Oro, with a
+                customer site for browsing and booking tours, plus admin and
+                staff dashboards for bookings, payments, itineraries and
+                reports.
+              </p>
+              <div class="flex items-center justify-between">
+                <div class="flex flex-wrap gap-2">
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >PHP</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >Laravel</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >MySQL</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >JS</span
+                  >
+                </div>
+                <span class="text-[10px] text-neutral-600 shrink-0"
+                  >Quick view</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: BISDAK VAPESHOP -->
+          <div
+            class="reveal-card project-card glass-panel rounded-2xl overflow-hidden"
+            style="transition-delay: 0.3s; cursor: pointer"
+            onclick="openLightbox(2)"
+          >
+            <div
+              class="project-img-wrap card-slides"
+              style="aspect-ratio: 16/10"
+            >
+              <img
+                src="assets/images/bisdak-hifi/image19.jpeg"
+                alt="BISDAK VAPESHOP storefront home"
+                class="project-img w-full h-full object-cover"
+                style="object-position: center top"
+              />
+              <img
+                src="assets/images/bisdak-hifi/image20.jpeg"
+                alt="BISDAK VAPESHOP vape devices"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+                style="object-position: center top"
+              />
+              <img
+                src="assets/images/bisdak-hifi/image1.jpeg"
+                alt="BISDAK VAPESHOP admin dashboard"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+                style="object-position: center top"
+              />
+              <img
+                src="assets/images/bisdak-hifi/image16.jpeg"
+                alt="BISDAK VAPESHOP inventory"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+                style="object-position: center top"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-3">
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-emerald"
+                  >E-Commerce</span
+                >
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-purple"
+                  >3rd Year</span
+                >
+              </div>
+              <h3 class="text-base font-medium mb-2">BISDAK VAPESHOP</h3>
+              <p
+                class="text-xs text-neutral-500 font-light leading-relaxed mb-4 line-clamp-2"
+              >
+                An IoT vape shop system that uses an Arduino barcode scanner and
+                stock weight detector, with an online storefront for
+                reservations and admin and staff panels for point of sale,
+                inventory and sales reports.
+              </p>
+              <div class="flex items-center justify-between">
+                <div class="flex flex-wrap gap-2">
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >PHP</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >CodeIgniter</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >MySQL</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >Bootstrap</span
+                  >
+                </div>
+                <span class="text-[10px] text-neutral-600 shrink-0"
+                  >Quick view</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Movies & Poster (Multimedia) -->
+          <div
+            class="reveal-card project-card glass-panel rounded-2xl overflow-hidden"
+            style="transition-delay: 0.4s; cursor: pointer"
+            onclick="openLightbox(3)"
+          >
+            <div
+              class="project-img-wrap card-slides"
+              style="aspect-ratio: 16/10"
+            >
+              <img
+                src="assets/images/SIMBAHAN%20POSTER.jpg"
+                alt="Simbahan movie poster"
+                class="project-img w-full h-full object-cover"
+                style="object-position: center 30%"
+              />
+              <img
+                src="assets/images/almost-you-poster.jpg"
+                alt="Almost You movie poster"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+                style="object-position: center 30%"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-3">
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-amber"
+                  >Multimedia</span
+                >
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-purple"
+                  >3rd Year</span
+                >
+              </div>
+              <h3 class="text-base font-medium mb-2">Movies & Poster</h3>
+              <p
+                class="text-xs text-neutral-500 font-light leading-relaxed mb-4 line-clamp-2"
+              >
+                Two short films and a movie poster created for our multimedia
+                subject. Showcasing video editing and poster design skills.
+              </p>
+              <div class="flex items-center justify-between">
+                <div class="flex flex-wrap gap-2">
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >Video Production</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >Editing</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >Storytelling</span
+                  >
+                </div>
+                <span class="text-[10px] text-neutral-600 shrink-0"
+                  >2 posters</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5: SNACKBUDDY -->
+          <div
+            class="reveal-card project-card glass-panel rounded-2xl overflow-hidden"
+            style="transition-delay: 0.5s; cursor: pointer"
+            onclick="openLightbox(4)"
+          >
+            <div
+              class="project-img-wrap card-slides"
+              style="aspect-ratio: 16/10"
+            >
+              <img
+                src="assets/images/snackbuddy/IMG_20250827_131627.jpg"
+                alt="SnackBuddy"
+                class="project-img w-full h-full object-cover"
+              />
+              <img
+                src="assets/images/snackbuddy/IMG_20250827_131734.jpg"
+                alt="SnackBuddy sweet snack recipes"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+              />
+              <img
+                src="assets/images/snackbuddy/IMG_20250827_131754.jpg"
+                alt="SnackBuddy salty and no cook snacks"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+              />
+              <img
+                src="assets/images/snackbuddy/IMG_20250827_131708.jpg"
+                alt="SnackBuddy task activity"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-3">
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-indigo"
+                  >Web Design</span
+                >
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-purple"
+                  >2nd Year</span
+                >
+              </div>
+              <h3 class="text-base font-medium mb-2">SnackBuddy</h3>
+              <p
+                class="text-xs text-neutral-500 font-light leading-relaxed mb-4 line-clamp-2"
+              >
+                A food/snack ordering website designed for our web development
+                subject. Features product listings and a clean ordering
+                interface.
+              </p>
+              <div class="flex items-center justify-between">
+                <div class="flex gap-2">
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >HTML</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >CSS</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >PHP</span
+                  >
+                </div>
+                <span class="text-[10px] text-neutral-600">Quick view</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6: DRAGON SLITER Game -->
+          <div
+            class="reveal-card project-card glass-panel rounded-2xl overflow-hidden"
+            style="transition-delay: 0.6s; cursor: pointer"
+            onclick="openGameModal()"
+          >
+            <div
+              class="project-img-wrap game-card-img card-slides"
+              style="aspect-ratio: 16/10"
+            >
+              <img
+                src="assets/images/dragon-sliter/menu.jpg"
+                alt="Dragon Sliter main menu"
+                class="project-img w-full h-full object-cover"
+                style="object-position: center top"
+              />
+              <img
+                src="assets/images/dragon-sliter/theme-select.jpg"
+                alt="Dragon Sliter theme select"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+                style="object-position: center top"
+              />
+              <img
+                src="assets/images/dragon-sliter/dragon-select.jpg"
+                alt="Dragon Sliter dragon select"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+                style="object-position: center top"
+              />
+              <img
+                src="assets/images/dragon-sliter/gameplay.jpg"
+                alt="Dragon Sliter gameplay"
+                loading="lazy"
+                class="project-img absolute inset-0 w-full h-full object-cover"
+                style="object-position: center top"
+              />
+              <span class="play-badge"
+                ><span class="play-dot"></span>Playable</span
+              >
+            </div>
+            <div class="p-6">
+              <div class="flex items-center gap-2 mb-3">
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-rose"
+                  >Game Dev</span
+                >
+                <span
+                  class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-purple"
+                  >2nd Year</span
+                >
+              </div>
+              <h3 class="text-base font-medium mb-2">Dragon Sliter</h3>
+              <p
+                class="text-xs text-neutral-500 font-light leading-relaxed mb-4 line-clamp-2"
+              >
+                A dragon snake game we built as a team for our programming
+                subject. Pick from 3 dragons and 3 worlds, then play it right in
+                your browser.
+              </p>
+              <div class="flex items-center justify-between">
+                <div class="flex gap-2">
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >Python</span
+                  >
+                  <span
+                    class="text-[10px] text-neutral-600 bg-white/5 px-2 py-1 rounded"
+                    >Pygame</span
+                  >
+                </div>
+                <span
+                  class="game-cta text-[10px] font-medium flex items-center gap-1"
+                  style="color: #fb7185"
+                >
+                  Play now
+                  <iconify-icon
+                    icon="lucide:arrow-right"
+                    width="12"
+                  ></iconify-icon>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATES ========== -->
+    <section id="certificates" class="relative z-10 py-24 md:py-32 px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+          <span
+            class="reveal text-[11px] uppercase tracking-widest text-amber-400 font-medium"
+            >Credentials</span
+          >
+          <h2
+            class="reveal text-3xl md:text-4xl font-semibold tracking-tight mt-4 gradient-text-subtle"
+            style="transition-delay: 0.1s"
+          >
+            Certificates &amp; Achievements
+          </h2>
+          <p
+            class="reveal text-neutral-500 text-sm mt-4 max-w-lg mx-auto"
+            style="transition-delay: 0.2s"
+          >
+            Awards, recognitions, seminars, and courses from my BSIT journey.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Certificate 1: Building an IT Career in the Age of AI -->
+          <div
+            class="reveal-card project-card cert-card glass-panel overflow-hidden"
+            style="transition-delay: 0.1s; cursor: pointer"
+            onclick="openLightbox(6)"
+          >
+            <div class="project-img-wrap" style="aspect-ratio: 4/3">
+              <img
+                src="assets/images/Certificates/certificate6.jpg"
+                alt="Certificate of Attendance for Hanifa A. Indad, Building an IT Career in the Age of Artificial Intelligence IT Assembly Seminar"
+                loading="lazy"
+                class="project-img w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Certificate 2: Cybersecurity Awareness and Data Privacy -->
+          <div
+            class="reveal-card project-card cert-card glass-panel overflow-hidden"
+            style="transition-delay: 0.2s; cursor: pointer"
+            onclick="openLightbox(7)"
+          >
+            <div class="project-img-wrap" style="aspect-ratio: 4/3">
+              <img
+                src="assets/images/Certificates/certificate7.jpg"
+                alt="Certificate of Attendance for Hanifa A. Indad, Cybersecurity Awareness, Data Privacy, and Digital Responsibility IT Assembly Seminar"
+                loading="lazy"
+                class="project-img w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Certificate 3: SCITE Third Year Representative -->
+          <div
+            class="reveal-card project-card cert-card glass-panel overflow-hidden"
+            style="transition-delay: 0.3s; cursor: pointer"
+            onclick="openLightbox(8)"
+          >
+            <div class="project-img-wrap" style="aspect-ratio: 4/3">
+              <img
+                src="assets/images/Certificates/certificate8.jpg"
+                alt="Certificate of Appreciation for Hanifa A. Indad, SCITE Third Year Representative, Academic Year 2025–2026"
+                loading="lazy"
+                class="project-img w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Certificate 4: Best in IoT Innovation Award -->
+          <div
+            class="reveal-card project-card cert-card glass-panel overflow-hidden"
+            style="transition-delay: 0.1s; cursor: pointer"
+            onclick="openLightbox(9)"
+          >
+            <div class="project-img-wrap" style="aspect-ratio: 4/3">
+              <img
+                src="assets/images/Certificates/certificate9.jpg"
+                alt="Certificate of Recognition for Hanifa A. Indad, Best in IoT Innovation Award"
+                loading="lazy"
+                class="project-img w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Certificate 5: IT Project Expo -->
+          <div
+            class="reveal-card project-card cert-card glass-panel overflow-hidden"
+            style="transition-delay: 0.2s; cursor: pointer"
+            onclick="openLightbox(10)"
+          >
+            <div class="project-img-wrap" style="aspect-ratio: 4/3">
+              <img
+                src="assets/images/Certificates/certificate1.jpg"
+                alt="Certificate of Recognition for Hanifa Indad, IT Project Expo"
+                loading="lazy"
+                class="project-img w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Certificate 6: Code Your Finances -->
+          <div
+            class="reveal-card project-card cert-card glass-panel overflow-hidden"
+            style="transition-delay: 0.3s; cursor: pointer"
+            onclick="openLightbox(11)"
+          >
+            <div class="project-img-wrap" style="aspect-ratio: 4/3">
+              <img
+                src="assets/images/Certificates/certificate4.jpg"
+                alt="Certificate of Attendance for Hanifa Indad, Code Your Finances IT Assembly Seminar"
+                loading="lazy"
+                class="project-img w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Certificate 7: Fit to Code -->
+          <div
+            class="reveal-card project-card cert-card glass-panel overflow-hidden"
+            style="transition-delay: 0.1s; cursor: pointer"
+            onclick="openLightbox(12)"
+          >
+            <div class="project-img-wrap" style="aspect-ratio: 4/3">
+              <img
+                src="assets/images/Certificates/certificate5.jpg"
+                alt="Certificate of Attendance for Hanifa Indad, Fit to Code IT Assembly Seminar"
+                loading="lazy"
+                class="project-img w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Certificate 8: Digital Communication Netiquette -->
+          <div
+            class="reveal-card project-card cert-card glass-panel overflow-hidden"
+            style="transition-delay: 0.2s; cursor: pointer"
+            onclick="openLightbox(13)"
+          >
+            <div class="project-img-wrap" style="aspect-ratio: 4/3">
+              <img
+                src="assets/images/Certificates/certificate2.jpg"
+                alt="Certificate of Participation for Hanifa A. Indad, Digital Communication Netiquette seminar"
+                loading="lazy"
+                class="project-img w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Certificate 9: Cybersecurity in Navigating the Online World -->
+          <div
+            class="reveal-card project-card cert-card glass-panel overflow-hidden"
+            style="transition-delay: 0.3s; cursor: pointer"
+            onclick="openLightbox(14)"
+          >
+            <div class="project-img-wrap" style="aspect-ratio: 4/3">
+              <img
+                src="assets/images/Certificates/certificate3.jpg"
+                alt="Certificate of Participation for Hanifa A. Indad, Cybersecurity in Navigating the Online World seminar"
+                loading="lazy"
+                class="project-img w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="relative z-10 py-24 md:py-32 px-6">
+      <div
+        class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-20 items-start"
+      >
+        <!-- Direct contact -->
+        <div>
+          <span
+            class="reveal text-[11px] uppercase tracking-widest text-emerald-400 font-medium"
+            >Contact</span
+          >
+          <h2 class="reveal about-title mt-4" style="transition-delay: 0.1s">
+            Let's connect
+          </h2>
+          <p
+            class="reveal text-neutral-400 text-sm leading-relaxed mt-5 max-w-md"
+            style="transition-delay: 0.2s"
+          >
+            Looking for an IT intern, a web developer, or a teammate for your
+            next project? Send me a message and I'll get back to you.
+          </p>
+
+          <ul class="contact-list reveal" style="transition-delay: 0.3s">
+            <li>
+              <span class="contact-label"
+                ><iconify-icon icon="lucide:mail" width="14"></iconify-icon
+                >Email</span
+              >
+              <a
+                id="contactEmail"
+                href="mailto:indadhanifa@gmail.com"
+                class="contact-value"
+                >indadhanifa@gmail.com</a
+              >
+              <button
+                type="button"
+                class="contact-copy"
+                data-copy="indadhanifa@gmail.com"
+                aria-label="Copy email address"
+              >
+                <iconify-icon icon="lucide:copy" width="15"></iconify-icon>
+              </button>
+            </li>
+            <li>
+              <span class="contact-label"
+                ><iconify-icon icon="lucide:phone" width="14"></iconify-icon
+                >Phone</span
+              >
+              <a href="tel:+639709166085" class="contact-value"
+                >+63 970 916 6085</a
+              >
+              <button
+                type="button"
+                class="contact-copy"
+                data-copy="+63 970 916 6085"
+                aria-label="Copy phone number"
+              >
+                <iconify-icon icon="lucide:copy" width="15"></iconify-icon>
+              </button>
+            </li>
+            <li>
+              <span class="contact-label"
+                ><iconify-icon icon="lucide:map-pin" width="14"></iconify-icon
+                >Location</span
+              >
+              <p class="contact-value is-plain">
+                Julio Pacana St., Licuan, Cagayan de Oro City, Misamis Oriental,
+                Philippines
+              </p>
+            </li>
+          </ul>
+
+          <!-- CV: put the PDF at assets/cv/Hanifa-Indad-CV.pdf -->
+          <div class="cv-card reveal mt-8" style="transition-delay: 0.35s">
+            <img src="assets/images/logo-mark.png" alt="" class="cv-icon" />
+            <div class="cv-text">
+              <h3>My CV</h3>
+              <p>Resume · PDF</p>
+            </div>
+            <div class="cv-actions">
+              <a
+                href="assets/cv/Hanifa-Indad-CV.pdf"
+                target="_blank"
+                rel="noopener"
+                class="cv-btn cv-btn-primary"
+                ><iconify-icon icon="lucide:eye" width="16"></iconify-icon>View
+                CV</a
+              >
+              <a
+                href="assets/cv/Hanifa-Indad-CV.pdf"
+                download
+                class="cv-btn cv-btn-ghost"
+                ><iconify-icon icon="lucide:download" width="16"></iconify-icon
+                >Download</a
+              >
+            </div>
+          </div>
+
+          <!-- Socials: replace each # with the profile link -->
+          <div class="reveal mt-8" style="transition-delay: 0.4s">
+            <h3 class="contact-form-title text-base mb-4">Follow me</h3>
+            <div class="social-row">
+              <a href="https://github.com/indadhanifa-lang" target="_blank" rel="noopener" aria-label="GitHub"
+                ><iconify-icon
+                  icon="simple-icons:github"
+                  width="20"
+                  style="color: #181717"
+                ></iconify-icon
+              ></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="Facebook"
+                ><iconify-icon
+                  icon="simple-icons:facebook"
+                  width="20"
+                  style="color: #1877f2"
+                ></iconify-icon
+              ></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="Instagram"
+                ><iconify-icon
+                  icon="simple-icons:instagram"
+                  width="20"
+                  style="color: #e4405f"
+                ></iconify-icon
+              ></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="TikTok"
+                ><iconify-icon
+                  icon="simple-icons:tiktok"
+                  width="20"
+                  style="color: #000000"
+                ></iconify-icon
+              ></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"
+                ><iconify-icon
+                  icon="simple-icons:linkedin"
+                  width="20"
+                  style="color: #0a66c2"
+                ></iconify-icon
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Message form: sent through Web3Forms (free, no backend). The access key is public by design. -->
+        <form
+          id="contactForm"
+          class="reveal-card glass-panel rounded-2xl p-6 sm:p-8 space-y-5"
+          style="transition-delay: 0.2s"
+        >
+          <h3 class="contact-form-title">Send a message</h3>
+          <input
+            type="hidden"
+            name="access_key"
+            value="a07c46d0-7ae4-4a09-9fd1-add1423a7666"
+          />
+          <input
+            type="checkbox"
+            name="botcheck"
+            class="hidden"
+            style="display: none"
+            tabindex="-1"
+            autocomplete="off"
+          />
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="cName" class="text-xs text-neutral-400 mb-2 block"
+                >Your name</label
+              >
+              <input
+                id="cName"
+                name="name"
+                type="text"
+                class="form-input"
+                placeholder="Juan Dela Cruz"
+                autocomplete="name"
+                required
+              />
+            </div>
+            <div>
+              <label for="cEmail" class="text-xs text-neutral-400 mb-2 block"
+                >Your email</label
+              >
+              <input
+                id="cEmail"
+                name="email"
+                type="email"
+                class="form-input"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+          </div>
+          <div>
+            <label for="cSubject" class="text-xs text-neutral-400 mb-2 block"
+              >Subject</label
+            >
+            <input
+              id="cSubject"
+              name="subject"
+              type="text"
+              class="form-input"
+              placeholder="Internship opportunity"
+              required
+            />
+          </div>
+          <div>
+            <label for="cMessage" class="text-xs text-neutral-400 mb-2 block"
+              >Message</label
+            >
+            <textarea
+              id="cMessage"
+              name="message"
+              class="form-input"
+              rows="6"
+              placeholder="Tell me about the role or project."
+              required
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="w-full inline-flex items-center justify-center gap-2 bg-white text-black text-sm font-medium px-7 py-3.5 rounded-full hover:scale-[1.01] transition-transform duration-300 disabled:opacity-60 disabled:cursor-wait"
+            style="box-shadow: 0 0 35px rgba(129, 140, 248, 0.15)"
+          >
+            <span>Send message</span>
+            <iconify-icon icon="lucide:send" width="16"></iconify-icon>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ========== DRAGON SLITER GAME MODAL ========== -->
+    <div
+      id="gameModal"
+      style="
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        background: rgba(0, 0, 0, 0.92);
+        backdrop-filter: blur(20px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        visibility: hidden;
+        transition:
+          opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+          visibility 0.45s;
+      "
+    >
+      <div
+        style="
+          position: relative;
+          max-width: 1200px;
+          width: 94%;
+          max-height: 92vh;
+          overflow-y: auto;
+          background: rgba(255, 255, 255, 0.04);
+          border: 1px solid rgba(255, 255, 255, 0.1);
+          border-radius: 1.5rem;
+          text-align: center;
+          transform: scale(0.92) translateY(20px);
+          transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        "
+        id="gameModalBox"
+      >
+        <button
+          onclick="closeGameModal()"
+          aria-label="Close"
+          style="
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #a3a3a3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.2s;
+          "
+          onmouseover="this.style.background = 'rgba(255,255,255,0.12)'"
+          onmouseout="this.style.background = 'rgba(255,255,255,0.06)'"
+        >
+          <iconify-icon icon="lucide:x" width="16"></iconify-icon>
+        </button>
+        <div
+          id="gameIntro"
+          class="grid md:grid-cols-[3fr_2fr] gap-8 items-center text-left"
+        >
+          <!-- Left: screenshots -->
+          <div>
+            <div
+              class="rounded-2xl overflow-hidden border border-white/10 bg-black"
+              style="aspect-ratio: 16/9"
+            >
+              <video
+                id="gameVideo"
+                src="assets/videos/dragon-sliter-demo.mp4"
+                poster="assets/images/dragon-sliter/menu.jpg"
+                muted
+                loop
+                playsinline
+                controls
+                preload="metadata"
+                aria-label="Dragon Sliter gameplay video"
+                class="w-full h-full object-cover"
+              ></video>
+              <img
+                id="gameShot"
+                src="assets/images/dragon-sliter/menu.jpg"
+                alt="Dragon Sliter main menu"
+                class="w-full h-full object-cover"
+                style="display: none"
+              />
+            </div>
+            <div class="flex gap-3 mt-3">
+              <button
+                onclick="showGameShot(this, 'video')"
+                class="game-thumb relative flex-1 rounded-lg overflow-hidden border border-white/40"
+                style="
+                  aspect-ratio: 16/10;
+                  cursor: pointer;
+                  padding: 0;
+                  background: none;
+                "
+                aria-label="Show gameplay video"
+              >
+                <img
+                  src="assets/images/dragon-sliter/menu.jpg"
+                  alt=""
+                  class="w-full h-full object-cover"
+                />
+                <span
+                  class="absolute inset-0 flex items-center justify-center bg-black/40 text-white"
+                >
+                  <iconify-icon
+                    icon="lucide:play-circle"
+                    width="22"
+                  ></iconify-icon>
+                </span>
+              </button>
+              <button
+                onclick="
+                  showGameShot(this, 'menu.jpg', 'Dragon Sliter main menu')
+                "
+                class="game-thumb flex-1 rounded-lg overflow-hidden border border-white/10 opacity-60"
+                style="
+                  aspect-ratio: 16/10;
+                  cursor: pointer;
+                  padding: 0;
+                  background: none;
+                "
+              >
+                <img
+                  src="assets/images/dragon-sliter/menu.jpg"
+                  alt="Main menu"
+                  class="w-full h-full object-cover"
+                />
+              </button>
+              <button
+                onclick="
+                  showGameShot(
+                    this,
+                    'theme-select.jpg',
+                    'Dragon Sliter theme selection: Lava, Forest and Ice',
+                  )
+                "
+                class="game-thumb flex-1 rounded-lg overflow-hidden border border-white/10 opacity-60"
+                style="
+                  aspect-ratio: 16/10;
+                  cursor: pointer;
+                  padding: 0;
+                  background: none;
+                "
+              >
+                <img
+                  src="assets/images/dragon-sliter/theme-select.jpg"
+                  alt="Select theme"
+                  class="w-full h-full object-cover"
+                />
+              </button>
+              <button
+                onclick="
+                  showGameShot(
+                    this,
+                    'dragon-select.jpg',
+                    'Dragon Sliter dragon selection: Red, Blue and Green',
+                  )
+                "
+                class="game-thumb flex-1 rounded-lg overflow-hidden border border-white/10 opacity-60"
+                style="
+                  aspect-ratio: 16/10;
+                  cursor: pointer;
+                  padding: 0;
+                  background: none;
+                "
+              >
+                <img
+                  src="assets/images/dragon-sliter/dragon-select.jpg"
+                  alt="Select dragon"
+                  class="w-full h-full object-cover"
+                />
+              </button>
+              <button
+                onclick="
+                  showGameShot(
+                    this,
+                    'gameplay.jpg',
+                    'Dragon Sliter gameplay in the Forest theme',
+                  )
+                "
+                class="game-thumb flex-1 rounded-lg overflow-hidden border border-white/10 opacity-60"
+                style="
+                  aspect-ratio: 16/10;
+                  cursor: pointer;
+                  padding: 0;
+                  background: none;
+                "
+              >
+                <img
+                  src="assets/images/dragon-sliter/gameplay.jpg"
+                  alt="Gameplay"
+                  class="w-full h-full object-cover"
+                />
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: details -->
+          <div>
+            <div class="flex items-center gap-2 mb-3">
+              <span
+                class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-rose"
+                >Game Dev</span
+              >
+              <span
+                class="text-[10px] uppercase tracking-wider font-medium px-2 py-0.5 rounded-full tag-purple"
+                >2nd Year</span
+              >
+            </div>
+            <h3
+              style="
+                font-family: &quot;Space Grotesk&quot;, sans-serif;
+                font-size: 1.5rem;
+                font-weight: 600;
+                color: #fff;
+                margin-bottom: 0.5rem;
+              "
+            >
+              Dragon Sliter
+            </h3>
+            <p
+              style="
+                font-size: 0.85rem;
+                color: #94a3b8;
+                font-weight: 300;
+                line-height: 1.6;
+                margin-bottom: 1.25rem;
+              "
+            >
+              A dragon snake game built as a team for our programming subject.
+              Choose your dragon, pick a theme, and survive as long as you can!
+            </p>
+
+            <ul
+              style="
+                font-size: 0.8rem;
+                color: #a3a3a3;
+                font-weight: 300;
+                line-height: 1.5;
+                margin-bottom: 1.25rem;
+              "
+              class="space-y-2"
+            >
+              <li class="flex gap-2">
+                <iconify-icon
+                  icon="lucide:flame"
+                  width="16"
+                  style="color: #fb7185; flex-shrink: 0; margin-top: 1px"
+                ></iconify-icon
+                >3 dragons: Red, Blue and Green
+              </li>
+              <li class="flex gap-2">
+                <iconify-icon
+                  icon="lucide:mountain"
+                  width="16"
+                  style="color: #fb7185; flex-shrink: 0; margin-top: 1px"
+                ></iconify-icon
+                >3 worlds: Forest, Ice and Lava
+              </li>
+              <li class="flex gap-2">
+                <iconify-icon
+                  icon="lucide:gauge"
+                  width="16"
+                  style="color: #fb7185; flex-shrink: 0; margin-top: 1px"
+                ></iconify-icon
+                >4 difficulty levels, power-ups and a leaderboard
+              </li>
+              <li class="flex gap-2">
+                <iconify-icon
+                  icon="lucide:keyboard"
+                  width="16"
+                  style="color: #fb7185; flex-shrink: 0; margin-top: 1px"
+                ></iconify-icon
+                >Arrow keys to move · Esc to pause · M for music
+              </li>
+            </ul>
+
+            <div class="mb-5">
+              <p
+                class="text-[10px] uppercase tracking-wider text-neutral-500 font-medium mb-2"
+              >
+                Developed by
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="inline-flex items-center gap-2 bg-white/5 border border-white/10 rounded-full pl-1 pr-3 py-1"
+                >
+                  <span
+                    class="w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-semibold"
+                    style="
+                      background: rgba(251, 113, 133, 0.15);
+                      color: #fb7185;
+                    "
+                    >HI</span
+                  >
+                  <span class="text-xs text-neutral-300">Hanifa Indad</span>
+                </span>
+                <span
+                  class="inline-flex items-center gap-2 bg-white/5 border border-white/10 rounded-full pl-1 pr-3 py-1"
+                >
+                  <span
+                    class="w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-semibold"
+                    style="background: rgba(168, 85, 247, 0.15); color: #c084fc"
+                    >ZS</span
+                  >
+                  <span class="text-xs text-neutral-300">Zues Sabit</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="flex gap-2 mb-6">
+              <span
+                class="text-[10px] text-neutral-500 bg-white/5 px-2 py-1 rounded"
+                >Python</span
+              >
+              <span
+                class="text-[10px] text-neutral-500 bg-white/5 px-2 py-1 rounded"
+                >Pygame</span
+              >
+            </div>
+
+            <button
+              onclick="launchDragonGame()"
+              style="
+                display: inline-flex;
+                align-items: center;
+                gap: 0.5rem;
+                background: #fff;
+                color: #000;
+                font-size: 0.875rem;
+                font-weight: 500;
+                padding: 0.875rem 2rem;
+                border-radius: 9999px;
+                border: none;
+                cursor: pointer;
+                transition: transform 0.2s;
+                box-shadow: 0 0 30px rgba(251, 113, 133, 0.2);
+              "
+              onmouseover="this.style.transform = 'scale(1.03)'"
+              onmouseout="this.style.transform = 'scale(1)'"
+            >
+              <iconify-icon icon="lucide:play" width="16"></iconify-icon>
+              Play Game
+            </button>
+            <p style="font-size: 0.65rem; color: #525252; margin-top: 0.75rem">
+              Plays right here in your browser. The first load takes a few
+              seconds.
+            </p>
+            <p
+              class="touch-only"
+              style="font-size: 0.75rem; color: #fbbf24; margin-top: 0.5rem"
+            >
+              This game uses the arrow keys, so play it on a computer with a
+              keyboard.
+            </p>
+          </div>
+        </div>
+        <div
+          id="gameFrameWrap"
+          style="
+            display: none;
+            width: 100%;
+            aspect-ratio: 16/9;
+            border-radius: 1rem;
+            overflow: hidden;
+            background: #000;
+          "
+        >
+          <!-- the game iframe is added by showGame() in portfolio.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== LIGHTBOX ========== -->
+    <div
+      class="lightbox-overlay"
+      id="lightbox"
+      onclick="closeLightboxOutside(event)"
+    >
+      <div class="lightbox-container" id="lightboxContainer">
+        <!-- Nav arrows -->
+        <button
+          class="lightbox-nav prev"
+          onclick="navigateLightbox(-1, event)"
+          aria-label="Previous"
+        >
+          <iconify-icon icon="lucide:chevron-left" width="20"></iconify-icon>
+        </button>
+        <button
+          class="lightbox-nav next"
+          onclick="navigateLightbox(1, event)"
+          aria-label="Next"
+        >
+          <iconify-icon icon="lucide:chevron-right" width="20"></iconify-icon>
+        </button>
+
+        <button
+          class="lightbox-close"
+          onclick="closeLightbox()"
+          aria-label="Close"
+        >
+          <iconify-icon icon="lucide:x" width="18"></iconify-icon>
+        </button>
+
+        <div class="lightbox-box grid md:grid-cols-[3fr_2fr] gap-8 items-start">
+          <!-- Left: big screenshot + thumbnails -->
+          <div>
+            <div class="lightbox-main">
+              <img id="lightboxMainImg" src="" alt="" />
+              <video
+                id="lightboxMainVideo"
+                controls
+                playsinline
+                preload="metadata"
+                hidden
+              ></video>
+            </div>
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+            <div class="lightbox-thumbs" id="lightboxThumbs"></div>
+          </div>
+          <!-- Right: details -->
+          <div id="lightboxDetails"></div>
+        </div>
+
+        <!-- Counter -->
+        <div class="lightbox-counter" id="lightboxCounter"></div>
+      </div>
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="relative z-10 border-t border-white/5 py-12 px-6">
+      <div
+        class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6"
+      >
+        <div class="flex items-center gap-3">
+          <img
+            src="assets/images/logo-mark.png"
+            alt="Hanifa Indad logo"
+            class="w-8 h-8 rounded-full"
+          />
+          <span class="text-sm font-medium">Hanifa Indad</span>
+        </div>
+
+        <p class="text-xs text-neutral-600">
+          © 2026 Hanifa. Designed & built as a college project.
+        </p>
+
+        <div class="flex items-center gap-4">
+          <a
+            href="#home"
+            class="text-xs text-neutral-500 hover:text-white transition-colors"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="text-xs text-neutral-500 hover:text-white transition-colors"
+            >About</a
+          >
+          <a
+            href="#projects"
+            class="text-xs text-neutral-500 hover:text-white transition-colors"
+            >Projects</a
+          >
+          <a
+            href="#certificates"
+            class="text-xs text-neutral-500 hover:text-white transition-colors"
+            >Certificates</a
+          >
+          <a
+            href="#contact"
+            class="text-xs text-neutral-500 hover:text-white transition-colors"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- Toast -->
+    <div id="toast" class="toast">
+      <div class="flex items-center gap-2">
+        <iconify-icon icon="lucide:check-circle" width="18"></iconify-icon>
+        <span></span>
+      </div>
+    </div>
+
+    <script src="assets/js/portfolio.js?v=21"></script>
+  </body>
+</html>
